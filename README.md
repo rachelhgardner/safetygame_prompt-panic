@@ -1,30 +1,27 @@
-# SafetyGame_Prompt Panic
+# Prompt Panic
 
-whimsical game
-### 1. Ad or Safe?
-**Core mechanic:**  
-Show 5–8 browser popups, banners, or permission prompts styled like things Chrome users might see. Players swipe **“block it”** or **“allow it.”**
+**▶ Play the game: https://promptpanic.lovable.app**
 
-**Why it would be fun or satisfying:**  
-Fast pattern-recognition feels smart instantly. It turns vague ad-block/security instincts into a quick gut-check game with satisfying right/wrong reveals.
+Browsers constantly ask for decisions: allow notifications, share location, accept
+a download, dismiss a warning. Prompt Panic helps players tell legitimate requests
+from deceptive ones before they click.
 
-This project was built with [Lovable](https://lovable.dev).
+<img width="565" height="499" alt="image" src="https://github.com/user-attachments/assets/47b629e8-0bab-46e1-b55e-dcf314357ff2" />
 
-## Build with Lovable
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/9957484e-4ed3-45a0-8ddf-a4c88f3bc9cf).
+## How it works
+Players see five to eight realistic browser popups, banners, and permission prompts,
+and swipe to **block it** or **allow it**. Each choice is followed by a reveal that
+explains whether the prompt was safe and what gave it away.
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+## Why I built it
+Most people respond to browser prompts on instinct, often just to make them go away.
+The game turns those split-second decisions into practice, helping players build
+reliable habits for recognizing scam popups and unnecessary permission requests.
 
-## Development
+## Part of a larger series
+While at the National Cybersecurity Center, I created the Daily Challenges series:
+more than 80 games released each weekday over four months, each focused on a single,
+practical security skill. 
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
+**Built with:** React, TypeScript, Tailwind CSS · prototyped with Lovable
